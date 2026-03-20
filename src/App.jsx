@@ -30,7 +30,7 @@ export default function App() {
         <main className="flex-1 flex flex-col items-center justify-center px-4 sm:px-6 md:px-8 text-center gap-5 sm:gap-6">
           <h2 className="gradient-text font-semibold leading-tight
                          text-[clamp(1.4rem,4.5vw,2.5rem)] sm:text-[clamp(1.8rem,4vw,3rem)] md:text-[clamp(2rem,3.5vw,3.5rem)] max-w-[22ch]">
-            Seu talento não é sorte. É repetição, coragem e <span className="underline decoration-violet-400/60">entrega</span>.
+            Seu motivador diário, sem <span className="underline decoration-violet-400/60">síndrome do impostor</span>.
           </h2>
 
           <PrimaryButton onClick={() => generate()} disabled={loading}>
